@@ -14,4 +14,4 @@ fi
 
 search_result=$(trans -p $word)
 notify-send -t 16000 "$search_result"
-echo "$search_result"
+# echo "$search_result"
