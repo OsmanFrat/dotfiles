@@ -12,4 +12,4 @@ if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
   exit 0
 fi
 
-search_result=$(trans -p $word) && notify-send -t echo "$search_result"
+search_result=$(trans -p $word) && notify-send -t 9000 echo "$search_result"
