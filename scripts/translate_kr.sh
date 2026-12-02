@@ -13,6 +13,6 @@ if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
 fi
 
 search_result=$(trans ko:tr $word)
-last_line=$(exif ... | tail -1)
-notify-send -t 16000 "$search_result"
+last_line=$(tail -1)
+notify-send -t 16000 "$last_line"
 # echo "$search_result"
