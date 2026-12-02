@@ -15,7 +15,7 @@ fi
 # API request (force IPv4, capture HTTP status)
 response=$(curl -4 -sS --connect-timeout 5 --max-time 10 \
   -w "\n%{http_code}" \
-  "https://api.dictionaryapi.dev/api/v2/entries/en_US/$word")
+  "https://api.dictionaryapi.dev/api/v2/entries/kr/$word")
 
 body=$(echo "$response" | sed '$d')
 status=$(echo "$response" | tail -n1)
