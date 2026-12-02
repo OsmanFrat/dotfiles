@@ -13,3 +13,5 @@ if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
 fi
 
 
+# sonucu bildirim olarak gonder
+notify-send -t 6000 "$word" "$definitions"
