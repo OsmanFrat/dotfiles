@@ -13,8 +13,4 @@ if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
 fi
 
 search_result=$(trans -p $word)
-# $search_result
-# echo ${search_result}
-# trans -p $word
-# sonucu bildirim olarak gonder
-notify-send -t 6000 $search_result
+notify-send -t 6000 echo "$search_result"
