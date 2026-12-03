@@ -20,5 +20,7 @@ fi
 
 # Get translation result, remove ANSI color codes with ansi2txt for better result
 search_result=$(trans :tr -p $word | ansi2txt | col -b)
-notify-send -t 16000 "$search_result"
+# notify-send -t 16000 "$search_result"
+notify-send -r 5 -t 16000 "$search_result"
+
 # echo "$search_result"
