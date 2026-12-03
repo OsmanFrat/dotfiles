@@ -13,7 +13,7 @@ if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
 fi
 
 search_result=$(trans ko:tr $word)
-last_line=$(tail -n -1)
+last_line=$(tail -1)
 echo "$search_result"
 echo "--------------------------------------------------------"
 echo "$last_line"
