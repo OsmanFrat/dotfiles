@@ -13,5 +13,5 @@ if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
 fi
 
 search_result=$(trans :tr $word)
-echo "$search_result" >> test.txt
-notify-send -t 16000 "$search_result"
+$result=$(echo "$search_result")
+notify-send -t 16000 "$result"
