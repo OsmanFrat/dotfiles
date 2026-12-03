@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 
-# This script needs to install ansi2txt package from Aur 
-# for clearing output for notify-send notification
+# This script needs(now with -no-ansi option in translate-shell it is optional) to install ansi2txt package from Aur for clearing output for notify-send notification
 
 # Priority:
 # 1) argument
@@ -15,14 +14,15 @@ if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
   exit 0
 fi
 
+search_result=$(trans -b -no-ansi  :@ja+tr+eng $word)
+notify-send -u normal -t 16000 "$word 
+$search_result"
+
+
 # Get last 2 lines of output with tail command
 # search_result=$(trans :tr $word | tail -2)
 
 # Get translation result, remove ANSI color codes with ansi2txt for better result  | ansi2txt | col -b
 # translate -p option for listening translation
-search_result=$(trans -b -no-ansi  :@ja+tr+eng $word)
 # notify-send -t 16000 "$search_result"
-notify-send -u normal -t 16000 "$word 
-$search_result"
-
 # echo "$search_result"
