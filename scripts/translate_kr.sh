@@ -12,6 +12,6 @@ if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
   exit 0
 fi
 
-search_result=${tail -1 $(trans :tr $word)}
+search_result=$(trans :tr $word tail -1)
 # notify_result=$(notify-send -t 16000 "$test")
 echo "$search_result"
