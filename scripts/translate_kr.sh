@@ -13,8 +13,5 @@ if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
 fi
 
 search_result=$(trans ko:tr $word)
-last_line=$("tail -n 10 $search_result")
 echo "$search_result"
-echo "--------------------------------------------------------"
-echo "$last_line"
-notify-send -t 16000 "$last_line"
+notify-send -t 16000 "$search_result"
