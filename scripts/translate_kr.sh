@@ -14,6 +14,9 @@ fi
 
 # search_result=$(trans :tr $word)
 search_result=$(trans :tr $word)
+# notify_result=$(notify-send -t 16000 "$search_result")
+test=$search_result
 echo "$search_result"
 echo "-------------------------------------------------------"
-notify_result=$(notify-send -t 16000 "$search_result")
+echo $test
+# echo "$notify_result"
