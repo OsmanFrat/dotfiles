@@ -22,6 +22,7 @@ fi
 # translate -p option for listening translation
 search_result=$(trans -b -no-ansi  :@ja+tr+eng $word)
 # notify-send -t 16000 "$search_result"
-notify-send -r 5 -t 16000 "<u>$word<\u> \n$search_result"
+notify-send -u normal -t 16000 "$word 
+$search_result"
 
 # echo "$search_result"
