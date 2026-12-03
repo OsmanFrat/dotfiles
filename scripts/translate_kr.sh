@@ -12,11 +12,7 @@ if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
   exit 0
 fi
 
-# search_result=$(trans :tr $word)
 search_result=$(trans :tr $word)
-# notify_result=$(notify-send -t 16000 "$search_result")
 test=$search_result
+# notify_result=$(notify-send -t 16000 "$test")
 echo "$search_result"
-echo "-------------------------------------------------------"
-echo $test
-# echo "$notify_result"
