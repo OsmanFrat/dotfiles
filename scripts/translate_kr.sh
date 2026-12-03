@@ -9,7 +9,7 @@
 word="${1:-$(wl-paste 2>/dev/null || wl-paste -p 2>/dev/null)}"
 
 # trans -b -no-ansi -j :@ja+tr+eng $word
-trans -sp -show-translation $word
+trans -sp -show-prompt-message=n $word
 search_result=$(trans -b -no-ansi -j :@ja+tr+eng $word)
 notify-send -u normal -t 20000 "$word 
 $search_result"
