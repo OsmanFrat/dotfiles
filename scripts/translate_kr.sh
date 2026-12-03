@@ -8,7 +8,7 @@
 # 3) primary selection (mouse select)
 word="${1:-$(wl-paste 2>/dev/null || wl-paste -p 2>/dev/null)}"
 
-search_result=$(trans -b -no-ansi -j :@ja+tr+eng $word)
+search_result=$(trans -p -b -no-ansi -j :@ja+tr+eng $word)
 notify-send -u normal -t 20000 "$word 
 $search_result"
 
@@ -24,6 +24,6 @@ $search_result"
 # search_result=$(trans :tr $word | tail -2)
 
 # Get translation result, remove ANSI color codes with ansi2txt for better result  | ansi2txt | col -b
-# translate -p option for listening translation
+# trans -p option for listening translation
 # notify-send -t 16000 "$search_result"
 # echo "$search_result"
