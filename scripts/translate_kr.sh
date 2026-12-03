@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
-# This script needs to install ansi2txt package for clearing output for
-# notify-send notification
+# This script needs to install ansi2txt package from Aur 
+# for clearing output for notify-send notification
 
 # Priority:
 # 1) argument
@@ -15,7 +15,9 @@ if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
   exit 0
 fi
 
+# Get last 2 lines of output with tail command
 # search_result=$(trans :tr $word | tail -2)
+
 search_result=$(trans :tr -p $word | ansi2txt | col -b)
 notify-send -t 16000 "$search_result"
 echo "$search_result"
