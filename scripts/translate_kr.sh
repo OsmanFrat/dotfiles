@@ -14,5 +14,5 @@ fi
 
 # search_result=$(trans :tr $word | tail -2)
 # notify_result=$(notify-send -t 16000 "$search_result")
-notify_result=$(notify-send -t 16000 "trans :tr $word | tail -2")
+notify_result=$(notify-send -t 16000 "(trans :tr $word | tail -2)")
 echo "$search_result"
