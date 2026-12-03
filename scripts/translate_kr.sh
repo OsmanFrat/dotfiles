@@ -18,6 +18,7 @@ fi
 # Get last 2 lines of output with tail command
 # search_result=$(trans :tr $word | tail -2)
 
+# Get translation result, remove ANSI color codes with ansi2txt for better result
 search_result=$(trans :tr -p $word | ansi2txt | col -b)
 notify-send -t 16000 "$search_result"
-echo "$search_result"
+# echo "$search_result"
