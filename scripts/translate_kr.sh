@@ -9,12 +9,12 @@
 word="${1:-$(wl-paste 2>/dev/null || wl-paste -p 2>/dev/null)}"
 
 # Empty or invalid input
-if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
-  notify-send -u critical -t 3000 "Invalid input"
-  exit 0
-fi
-
-search_result=$(trans -b -no-ansi  :@ja+tr+eng $word)
+# if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
+#   notify-send -u critical -t 3000 "Invalid input"
+#   exit 0
+# fi
+#
+search_result=$(trans -b -no-ansi -j :@ja+tr+eng $word)
 notify-send -u normal -t 16000 "$word 
 $search_result"
 
