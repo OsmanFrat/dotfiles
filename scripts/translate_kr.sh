@@ -14,5 +14,7 @@ fi
 
 search_result=$(trans ko:tr $word)
 last_line=$(tail -n 10)
-notify-send -t 16000 "$last_line"
-# echo "$search_result"
+echo "$search_result"
+echo "--------------------------------------------------------"
+echo "$last_line"
+# notify-send -t 16000 "$last_line"
