@@ -12,6 +12,6 @@ if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
   exit 0
 fi
 
-search_result=$(trans ko:tr $word)
-echo "$search_result"
+search_result=$(trans :tr $word)
+echo "$search_result" >> test.txt
 notify-send -t 16000 "$search_result"
