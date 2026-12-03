@@ -18,9 +18,9 @@ fi
 # Get last 2 lines of output with tail command
 # search_result=$(trans :tr $word | tail -2)
 
-# Get translation result, remove ANSI color codes with ansi2txt for better result
+# Get translation result, remove ANSI color codes with ansi2txt for better result  | ansi2txt | col -b
 # translate -p option for listening translation
-search_result=$(trans :ja+tr $word | ansi2txt | col -b)
+search_result=$(trans -b -no-ansi :ja+tr+eng $word)
 # notify-send -t 16000 "$search_result"
 notify-send -r 5 -t 16000 "$search_result"
 
