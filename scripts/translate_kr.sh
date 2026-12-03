@@ -8,15 +8,16 @@
 # 3) primary selection (mouse select)
 word="${1:-$(wl-paste 2>/dev/null || wl-paste -p 2>/dev/null)}"
 
+search_result=$(trans -b -no-ansi -j :@ja+tr+eng $word)
+notify-send -u normal -t 20000 "$word 
+$search_result"
+
+
 # Empty or invalid input
 # if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
 #   notify-send -u critical -t 3000 "Invalid input"
 #   exit 0
 # fi
-#
-search_result=$(trans -b -no-ansi -j :@ja+tr+eng $word)
-notify-send -u normal -t 16000 "$word 
-$search_result"
 
 
 # Get last 2 lines of output with tail command
