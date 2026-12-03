@@ -13,15 +13,6 @@ if [[ -z "$word" || "$word" =~ [\/[:space:]] ]]; then
 fi
 
 # search_result=$(trans :tr $word | tail -2)
-search_result=$(trans :tr $word)
-while (<>) {
-    s/ \e[ #%()*+\-.\/]. |
-       \e\[ [ -?]* [@-~] | # CSI ... Cmd
-       \e\] .*? (?:\e\\|[\a\x9c]) | # OSC ... (ST|BEL)
-       \e[P^_] .*? (?:\e\\|\x9c) | # (DCS|PM|APC) ... ST
-       \e. //xg;
-    print;
-}
-# notify_result=$(notify-send -t 16000 "$search_result")
-notify_result=$(notify-send -t 16000 "(trans :tr $word | tail -2)")
+search_result=$(trans :tr $word | ansi2txt | col -b)
+notify-send -t 16000 "$search_result"
 echo "$search_result"
