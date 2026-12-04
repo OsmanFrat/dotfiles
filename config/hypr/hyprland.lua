@@ -282,6 +282,8 @@ hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen(true))
 
+hl.bind(mainMod .. " SHIFT+ J")
+
 -- Move current window with mainMod SHIFT + vim keys
 -- hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 -- hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle onlylit"))    -- dwindle only Move focus with mainMod + arrow keys
