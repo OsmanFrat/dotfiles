@@ -284,7 +284,7 @@ hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(menu))
 -- Move current window with mainMod SHIFT + vim keys
 -- hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 -- hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle onlylit"))    -- dwindle only Move focus with mainMod + arrow keys
-hl.bind(mainMod .. "SHIFT + J", hl.dsp.layout("togglesplit"))    -- dwindle onlylit"))    -- dwindle only Move focus with mainMod + arrow keys
+-- hl.bind(mainMod .. "SHIFT + J", hl.dsp.layout("window"))    -- dwindle onlylit"))    -- dwindle only Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + H",  hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + L", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + K",    hl.dsp.focus({ direction = "up" }))
