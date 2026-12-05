@@ -292,6 +292,12 @@ hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen(true))
 
+--[[
+bind = ALT SHIFT, S, exec, $hyprshot_region_copy
+bind = ALT SHIFT, PRINT, exec, $hyprshot_fullscreen_copy
+bind = ALT, PRINT, exec, $hyprshot_fullscreen_save
+--]]
+
 -- Move current window with mainMod SHIFT + vim keys
 hl.bind(mainMod .. " + SHIFT + H", hl.dsp.window.move({ direction = "left"}))
 hl.bind(mainMod .. " + SHIFT + J", hl.dsp.window.move({ direction = "down"}))
