@@ -292,12 +292,7 @@ hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen(true))
 
---[[
-bind = ALT SHIFT, S, exec, $hyprshot_region_copy
-bind = ALT SHIFT, PRINT, exec, $hyprshot_fullscreen_copy
-bind = ALT, PRINT, exec, $hyprshot_fullscreen_save
---]]
-
+-- Screenshot
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd(hyprshot_region_copy))
 hl.bind(mainMod .. " + SHIFT + PRINT", hl.dsp.exec_cmd(hyprshot_fullscreen_copy))
 hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd(hyprshot_fullscreen_save))
