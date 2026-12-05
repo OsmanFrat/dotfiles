@@ -315,7 +315,10 @@ bind = $mainMod CTRL, J, resizeactive, 0 50
 local function resize(x, y)
   return function() hl.dispatch(hl.dsp.window.resize({ x = x, y = y, relative = true })) end
 end
-hl.bind("SUPER + H", resize(-10, 0), { repeating = true })
+hl.bind(mainMod .. " + CTRL + L", resize(-10, 0), { repeating = true })
+hl.bind(mainMod .. " + CTRL + H", resize(-10, 0), { repeating = true })
+hl.bind(mainMod .. " + CTRL + H", resize(-10, 0), { repeating = true })
+hl.bind(mainMod .. " + CTRL + H", resize(-10, 0), { repeating = true })
 
 -- hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + Y", hl.dsp.layout("togglesplit")) -- dwindle onlylit"))    -- dwindle only 
