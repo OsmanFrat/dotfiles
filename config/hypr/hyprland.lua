@@ -40,10 +40,10 @@ local terminal    = "kitty"
 local fileManager = "thunar"
 local menu = "rofi -show"
 
-hyprshot_region_copy = hyprshot -s -m region --clipboard-only
-hyprshot_fullscreen_copy = hyprshot -m output -m eDP-1  --clipboard-only -z
+local hyprshot_region_copy = "hyprshot -s -m region --clipboard-only"
+local hyprshot_fullscreen_copy = "hyprshot -m output -m eDP-1"  --clipboard-only -z
 -- $hyprshot_fullscreen_save = hyprshot -m output -m eDP-1 -o /home/ozu/Pictures/Screenshots -f "full_screen_$(date +%Y%m%d_%H%M%S).png"
-hyprshot_fullscreen_save = hyprshot -m output -m eDP-1 -o /home/ozu/Pictures/Screenshots/ 
+local hyprshot_fullscreen_save = "hyprshot -m output -m eDP-1 -o /home/ozu/Pictures/Screenshots/"
 
 
 
