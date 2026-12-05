@@ -303,6 +303,16 @@ hl.bind(mainMod .. " + SHIFT + J", hl.dsp.window.move({ direction = "down"}))
 hl.bind(mainMod .. " + SHIFT + K", hl.dsp.window.move({ direction = "up"}))
 hl.bind(mainMod .. " + SHIFT + L", hl.dsp.window.move({ direction = "right"}))
 
+-- Window resize
+--[[
+# Resize active window with mainMod CTRL + vim keys
+bind = $mainMod CTRL, L, resizeactive, 50 0   
+bind = $mainMod CTRL, H, resizeactive, -50 0  
+bind = $mainMod CTRL, K, resizeactive, 0 -50  
+bind = $mainMod CTRL, J, resizeactive, 0 50
+--]]
+hl.bind(mainMod .. "")
+
 -- hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + Y", hl.dsp.layout("togglesplit")) -- dwindle onlylit"))    -- dwindle only 
 
