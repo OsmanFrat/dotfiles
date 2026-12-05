@@ -74,6 +74,7 @@ hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
 
+-- Atode atarashi yarikata shirabete
 -- ecosystem:no_update_news = true
 
 -----------------------
