@@ -311,7 +311,7 @@ bind = $mainMod CTRL, H, resizeactive, -50 0
 bind = $mainMod CTRL, K, resizeactive, 0 -50  
 bind = $mainMod CTRL, J, resizeactive, 0 50
 --]]
-hl.bind(mainMod .. " + CTRL + L", hl.dsp.window.size({"window_x * 0.5", "window_y * 0.5"}))
+-- hl.bind(mainMod .. " + CTRL + L", hl.dsp.window.size({"window_x * 0.5", "window_y * 0.5"}))
 
 -- hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + Y", hl.dsp.layout("togglesplit")) -- dwindle onlylit"))    -- dwindle only 
