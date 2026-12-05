@@ -282,7 +282,6 @@ hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen(true))
 
-
 -- Move current window with mainMod SHIFT + vim keys
 hl.bind(mainMod .. " + SHIFT + H", hl.dsp.window.move({ direction = "left"}))
 hl.bind(mainMod .. " + SHIFT + J", hl.dsp.window.move({ direction = "down"}))
@@ -290,8 +289,9 @@ hl.bind(mainMod .. " + SHIFT + K", hl.dsp.window.move({ direction = "up"}))
 hl.bind(mainMod .. " + SHIFT + L", hl.dsp.window.move({ direction = "right"}))
 
 -- hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
--- hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle onlylit"))    -- dwindle only Move focus with mainMod + arrow keys
+-- hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle onlylit"))    -- dwindle only 
 
+-- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + H",  hl.dsp.focus({ direction = "left" }))
 hl.bind(mainMod .. " + L", hl.dsp.focus({ direction = "right" }))
 hl.bind(mainMod .. " + K",    hl.dsp.focus({ direction = "up" }))
