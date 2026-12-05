@@ -40,6 +40,12 @@ local terminal    = "kitty"
 local fileManager = "thunar"
 local menu = "rofi -show"
 
+hyprshot_region_copy = hyprshot -s -m region --clipboard-only
+hyprshot_fullscreen_copy = hyprshot -m output -m eDP-1  --clipboard-only -z
+-- $hyprshot_fullscreen_save = hyprshot -m output -m eDP-1 -o /home/ozu/Pictures/Screenshots -f "full_screen_$(date +%Y%m%d_%H%M%S).png"
+hyprshot_fullscreen_save = hyprshot -m output -m eDP-1 -o /home/ozu/Pictures/Screenshots/ 
+
+
 
 -------------------
 ---- AUTOSTART ----
@@ -50,11 +56,11 @@ local menu = "rofi -show"
 -- Autostart necessary processes (like notifications daemons, status bars, etc.)
 -- Or execute your favorite apps at launch like this:
 --
--- hl.on("hyprland.start", function () 
---   hl.exec_cmd(terminal)
---   hl.exec_cmd("nm-applet")
---   hl.exec_cmd("waybar & hyprpaper & firefox")
--- end)
+hl.on("hyprland.start", function ()
+  -- hl.exec_cmd(terminal)
+  hl.exec_cmd("nm-applet")
+  hl.exec_cmd("waybar & hyprpaper")
+end)
 
 
 -------------------------------
