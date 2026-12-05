@@ -294,7 +294,9 @@ hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen(true))
 
 -- Screenshot
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd(hyprshot_region_copy))
-hl.bind(mainMod .. " + SHIFT + PRINT", hl.dsp.exec_cmd(hyprshot_fullscreen_copy)) hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd(hyprshot_fullscreen_save))
+hl.bind(mainMod .. " + SHIFT + PRINT", hl.dsp.exec_cmd(hyprshot_fullscreen_copy))
+hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd(hyprshot_fullscreen_save))
+
 -- Move current window with mainMod SHIFT + vim keys
 hl.bind(mainMod .. " + SHIFT + H", hl.dsp.window.move({ direction = "left"}))
 hl.bind(mainMod .. " + SHIFT + J", hl.dsp.window.move({ direction = "down"}))

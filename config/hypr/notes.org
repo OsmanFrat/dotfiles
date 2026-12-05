@@ -1,2 +1,2 @@
 * [ ] Yapilacaklar:
-** [ ]  
+** [ ] window resize  
