@@ -29,9 +29,13 @@ hl.monitor({
     scale    = "1",
 })
 
-
-
-
+-- wallpaper
+-- wallpaper {
+--     monitor ="eDP-1",
+--     path = "/home/ozu/dotfiles/Pictures/Wallpapers/autum.jpg",
+--     fit_mode = "coveJKUJK
+-- }
+--
 ---------------------
 ---- MY PROGRAMS ----
 ---------------------
