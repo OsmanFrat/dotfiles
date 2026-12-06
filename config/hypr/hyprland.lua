@@ -61,7 +61,7 @@ hl.on("hyprland.start", function ()
   hl.exec_cmd("nm-applet")
   hl.exec_cmd("waybar & hyprpaper")
   hl.exec_cmd("wl-paste --type text --watch clipman store")
-  hl.exec_cmd("ibus start")
+  hl.exec_cmd("ibus start --type wayland ")
 end)
 
 
