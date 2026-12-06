@@ -75,9 +75,10 @@ hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
 hl.env("GTK_IM_MODULE", "wayland")
 hl.env("XMODIFIERS", "@im=ibus")
-hl.env("GTK_IM_MODULE", "wayland")
-QT_IM_MODULES=wayland;ibus
-QT_IM_MODULE=ibus
+hl.env("QT_IM_MODULES", "wayland;ibus")
+hl.env("QT_IM_MODULE", "ibus")
+hl.env("ecosystem", "no_update_news")
+
 -- Atode atarashi yarikata shirabete
 -- ecosystem:no_update_news = true
 
