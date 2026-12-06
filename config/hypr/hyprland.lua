@@ -253,7 +253,7 @@ hl.config({
     input = {
         kb_layout  = "us,kr",
         kb_model   = "",
-        kb_options = "caps:swapescape", "grp:super_enter_toggle",
+        kb_options = "caps:swapescape",
         kb_rules   = "",
 
         follow_mouse = 1,
