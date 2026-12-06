@@ -246,7 +246,7 @@ hl.config({
 
 hl.config({
     input = {
-        kb_layout  = "us",
+        kb_layout  = "us,kr",
         kb_variant = "",
         kb_model   = "",
         kb_options = "caps:swapescape",
