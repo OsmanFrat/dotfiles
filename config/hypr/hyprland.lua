@@ -249,7 +249,7 @@ hl.config({
         kb_layout  = "us,kr",
         kb_variant = "",
         kb_model   = "",
-        kb_options = "caps:swapescape",
+        kb_options = "caps:swapescape , grp:pause_toggle",
         kb_rules   = "",
 
         follow_mouse = 1,
