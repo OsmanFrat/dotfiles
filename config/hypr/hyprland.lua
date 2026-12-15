@@ -297,7 +297,7 @@ local mainMod = "ALT" -- Sets "Windows" key as main modifier
 
 -- Example binds, see https://wiki.hypr.land/configuring/core/binds/ for more
 hl.bind(mainMod .. " + W", hl.dsp.exec_cmd(terminal))
-local closeWindowBind = hl.bind(mainMod .. " + Q", hl.dsp.window.close())
+hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 -- closeWindowBind:set_enabled(false)
 hl.bind(mainMod .. " + M", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
@@ -307,8 +307,8 @@ hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen(true))
 
 -- Screenshot
 hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd(hyprshot_region_copy))
-hl.bind(mainMod .. " + SHIFT + PRINT", hl.dsp.exec_cmd(hyprshot_fullscreen_copy))
-hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd(hyprshot_fullscreen_save))
+hl.bind("SUPER + SHIFT + PRINT", hl.dsp.exec_cmd(hyprshot_fullscreen_copy))
+hl.bind("SUPER + PRINT", hl.dsp.exec_cmd(hyprshot_fullscreen_save))
 
 -- Move current window with mainMod SHIFT + vim keys
 hl.bind(mainMod .. " + SHIFT + H", hl.dsp.window.move({ direction = "left"}))
