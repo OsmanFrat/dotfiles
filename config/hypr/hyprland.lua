@@ -306,7 +306,7 @@ hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen(true))
 
 -- Screenshot
-hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd(hyprshot_region_copy))
+hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd(hyprshot_region_copy))
 hl.bind(mainMod .. " + SHIFT + PRINT", hl.dsp.exec_cmd(hyprshot_fullscreen_copy))
 hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd(hyprshot_fullscreen_save))
 
