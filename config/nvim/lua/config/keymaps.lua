@@ -59,3 +59,14 @@ vim.keymap.set("n", "<leader>fn", function()
     no_ignore = true,
   })
 end, { desc = "Open notes" })
+
+-- open rss saved articles
+vim.keymap.set("n", "<leader>fr", function()
+  require("telescope.builtin").find_files({
+    cwd = "~/rss-saved/",
+    find_command = { "rg", "--files", "--glob", "*.org" },
+    no_ignore = true,
+  })
+end, { desc = "Open rss articles" })
+
+
