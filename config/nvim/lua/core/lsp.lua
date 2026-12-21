@@ -3,7 +3,8 @@ vim.lsp.enable({
 	"clangd",
 	"pyright",
     "jdtls",
-    "omnisharp"
+    "omnisharp",
+    "cmake-language-server"
 })
 
 vim.diagnostic.config({
