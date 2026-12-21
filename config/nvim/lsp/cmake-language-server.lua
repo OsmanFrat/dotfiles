@@ -3,7 +3,8 @@ return {
 		"cmake-language-server",
 	},
 	filetypes = {
-		"cmake"
+		"cmake",
+        "CMakeLists.txt"
 	},
 	root_markers = {
 		".git",
