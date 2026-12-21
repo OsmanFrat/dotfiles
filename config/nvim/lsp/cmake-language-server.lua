@@ -1,6 +1,6 @@
 return {
 	cmd = {
-		"clangd",
+		"cmake-language-server",
 	},
 	filetypes = {
 		"cmake"
