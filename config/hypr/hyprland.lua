@@ -44,7 +44,7 @@ local hyprshot_region_copy = "hyprshot -s -m region --clipboard-only"
 local hyprshot_fullscreen_copy = "hyprshot -m output -m eDP-1"  --clipboard-only -z
 local hyprshot_fullscreen_save = "hyprshot -m output -m eDP-1 -o /home/ozu/Pictures/Screenshots -f full_screen_$(date +%Y%m%d_%H%M%S).png"
 local hyprshot_fullscreen_save = "hyprshot -m output -m eDP-1 -o /home/ozu/Pictures/Screenshots/"
-
+local translation_script = "./home/ozu/dotfiles/scripts/translate_new.sh"
 
 
 -------------------
@@ -369,7 +369,8 @@ hl.bind("XF86AudioPause", hl.dsp.exec_cmd("playerctl play-pause"), { locked = tr
 hl.bind("XF86AudioPlay",  hl.dsp.exec_cmd("playerctl play-pause"), { locked = true })
 hl.bind("XF86AudioPrev",  hl.dsp.exec_cmd("playerctl previous"),   { locked = true })
 
-
+-- Scripts
+hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd(hyprshot_region_copy))
 --------------------------------
 ---- WINDOWS AND WORKSPACES ----
 --------------------------------
