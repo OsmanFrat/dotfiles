@@ -370,7 +370,8 @@ hl.bind("XF86AudioPlay",  hl.dsp.exec_cmd("playerctl play-pause"), { locked = tr
 hl.bind("XF86AudioPrev",  hl.dsp.exec_cmd("playerctl previous"),   { locked = true })
 
 -- Scripts
-hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd(hyprshot_region_copy))
+hl.bind(mainMod .. " + F10", hl.dsp.exec_cmd(translation_script))
+
 --------------------------------
 ---- WINDOWS AND WORKSPACES ----
 --------------------------------
