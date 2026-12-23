@@ -44,7 +44,7 @@ local hyprshot_region_copy = "hyprshot -s -m region --clipboard-only"
 local hyprshot_fullscreen_copy = "hyprshot -m output -m eDP-1"  --clipboard-only -z
 local hyprshot_fullscreen_save = "hyprshot -m output -m eDP-1 -o /home/ozu/Pictures/Screenshots -f full_screen_$(date +%Y%m%d_%H%M%S).png"
 local hyprshot_fullscreen_save = "hyprshot -m output -m eDP-1 -o /home/ozu/Pictures/Screenshots/"
-local translation_script = "./home/ozu/dotfiles/scripts/translate_new.sh"
+local translation_script = "./dotfiles/scripts/translate_new.sh"
 
 
 -------------------
