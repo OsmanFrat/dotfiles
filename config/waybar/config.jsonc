@@ -233,7 +233,7 @@
     "critical-threshold": 80,
     "interval": 5,
     "format": "{temperatureC}°C",
-    "on-click-right": "pkill waybar & hyprctl dispatch exec waybar"
+    "on-click-right": "pkill waybar & hyprctl dispatch \"hl.dsp.exec_cmd('waybar')\""
   },
 
   "hyprland/language": {
