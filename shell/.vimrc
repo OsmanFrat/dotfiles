@@ -34,8 +34,14 @@ nnoremap <silent> <leader> :WhichKey '<Space>'<CR>
 
 let g:which_key_map = {}
 
-let g:which_key_map.w = [':w', 'Save file']
-let g:which_key_map.q = [':wq', 'Save and quit']
+let g:which_key_map.w = ':w' : 'Save file',
+let g:which_key_map.q = ':wq': 'Save and quit'
+let g:which_key_map.w = {
+    \ 'w' : 'Save file',
+    \ 'wq' : 'Save and quit',
+    \ }
+
+
 let g:which_key_map.f = {
     \ 'name' : '+FZF',
     \ 'f' : [':Files', 'Find files'],
