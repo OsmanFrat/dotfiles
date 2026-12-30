@@ -55,6 +55,9 @@ function! s:goyo_leave()
   set nospell
 endfunction
 
+autocmd! User GoyoEnter nested call <SID>goyo_enter()
+autocmd! User GoyoLeave nested call <SID>goyo_leave()
+
 set termguicolors
 
 " Tokyonight theme settings
@@ -68,7 +71,7 @@ call plug#begin('~/.vim/plugged')
 Plug 'ghifarit51/tokyonight-vim'
 Plug 'junegunn/fzf', { 'do': './install --bin', 'dir': '~/.fzf' }
 Plug 'junegunn/fzf.vim'
-Plug 'junegunn/goyo.vim'
+Plug 'junegunn/goyo.vim' { 'for': 'markdown' }
 Plug 'liuchengxu/vim-which-key'
 
 call plug#end()
