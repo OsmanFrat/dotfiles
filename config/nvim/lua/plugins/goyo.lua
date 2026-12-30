@@ -9,7 +9,7 @@ return {
                 pattern = "GoyoEnter",
                 callback = function()
                     vim.opt.spell = true
-                    vim.opt.spelllang = { "en", "tr" }
+                    vim.opt.spelllang = { "en_us", "tr" }
                 end,
             })
 
