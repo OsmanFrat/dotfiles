@@ -52,6 +52,7 @@ require("lazy").setup({
         -- { import = "plugins.orgmode-babel"},
         -- { import = "plugins.headlines"}
         { import = "plugins.luasnip"},
+        { import = "plugins.goyo"},
 	},
 	-- Configure any other settings here. See the documentation for more details.
 	-- colorscheme that will be used when installing plugins.
