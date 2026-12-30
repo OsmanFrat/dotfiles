@@ -46,3 +46,14 @@ call plug#end()
 " Set the colorscheme
 colorscheme tokyonight
 
+" Save & Quit
+map("n", "<leader>w", "<cmd>w<CR>", { desc = "Save file" })
+map("n", "<leader>q", "<cmd>wq<CR>", { desc = "Save and quit" })
+
+" FZF
+map("n", "<leader>ff", "<cmd>Files<CR>", { desc = "Find files" })
+map("n", "<leader>fo", "<cmd>History<CR>", { desc = "Recently opened files" })
+
+" Save & Quit
+map("n", "<leader>w", "<cmd>w<CR>", { desc = "Save file" })
+map("n", "<leader>q", "<cmd>wq<CR>", { desc = "Save and quit" })
