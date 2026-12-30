@@ -45,7 +45,7 @@ require("lazy").setup({
 		-- { import = "plugins.conform" },
 		-- { import = "plugins.neorg" },
 		{ import = "plugins.plenary" },
-        -- { import = "plugins.render-markdown"},
+        { import = "plugins.render-markdown"},
         -- { import = "plugins.mini-icons"},
 		{ import = "plugins.nvim-orgmode" },
         { import = "plugins.org-bullets"},
