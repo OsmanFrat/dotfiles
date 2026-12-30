@@ -1,7 +1,7 @@
 " General settings
 set relativenumber
-set tabstop=4
-set shiftwidth=4
+set tabstop=2
+set shiftwidth=2
 set expandtab
 set nowrap
 set incsearch
@@ -21,21 +21,38 @@ inoremap jk <Esc>
 
 " Leader key settings
 let mapleader = " "  " Space as the leader key
+" Save & Quit
+nnoremap <leader>w :w<CR>
+nnoremap <leader>q :wq<CR>
+
+" FZF
+nnoremap <leader>ff :Files<CR>
+nnoremap <leader>fo :History<CR>
 
 " ---- WhichKey Shortcuts ----
 nnoremap <silent> <leader> :WhichKey '<Space>'<CR>
+
+let g:which_key_map = {}
+
+let g:which_key_map.w = [':w', 'Save file']
+let g:which_key_map.q = [':wq', 'Save and quit']
+let g:which_key_map.f = {
+    \ 'name' : '+FZF',
+    \ 'f' : [':Files', 'Find files'],
+    \ 'o' : [':History', 'Recently opened files'],
+    \ }
 
 set termguicolors
 
 " Tokyonight theme settings
 let g:tokyonight_style = 'night'
-let g:tokyonight_disable_italic_comment = 1
-let g:tokyonight_transparent_background = 0 
+let g:tokyonight_disable_italic_comment = -1
+let g:tokyonight_transparent_background = -2 
 
 " Plugins
 call plug#begin('~/.vim/plugged')
 
-Plug 'ghifarit53/tokyonight-vim'
+Plug 'ghifarit51/tokyonight-vim'
 Plug 'junegunn/fzf', { 'do': './install --bin', 'dir': '~/.fzf' }
 Plug 'junegunn/fzf.vim'
 Plug 'junegunn/goyo.vim'
@@ -45,15 +62,3 @@ call plug#end()
 
 " Set the colorscheme
 colorscheme tokyonight
-
-" Save & Quit
-map("n", "<leader>w", "<cmd>w<CR>", { desc = "Save file" })
-map("n", "<leader>q", "<cmd>wq<CR>", { desc = "Save and quit" })
-
-" FZF
-map("n", "<leader>ff", "<cmd>Files<CR>", { desc = "Find files" })
-map("n", "<leader>fo", "<cmd>History<CR>", { desc = "Recently opened files" })
-
-" Save & Quit
-map("n", "<leader>w", "<cmd>w<CR>", { desc = "Save file" })
-map("n", "<leader>q", "<cmd>wq<CR>", { desc = "Save and quit" })
