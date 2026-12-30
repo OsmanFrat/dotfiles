@@ -70,8 +70,8 @@ call plug#begin('~/.vim/plugged')
 
 Plug 'ghifarit51/tokyonight-vim'
 Plug 'junegunn/fzf', { 'do': './install --bin', 'dir': '~/.fzf' }
-Plug 'junegunn/fzf.vim'
-Plug 'junegunn/goyo.vim' { 'for': 'markdown' }
+Plug 'junegunn/fzf.vim',
+Plug 'junegunn/goyo.vim', { 'for': 'markdown' }
 Plug 'liuchengxu/vim-which-key'
 
 call plug#end()
