@@ -20,6 +20,7 @@ set norelativenumber
 set signcolumn=no
 set foldcolumn=0
 set fillchars=eob:.
+set spell spelllang=en_us
 
 syntax enable
 
@@ -54,7 +55,6 @@ let g:which_key_map.f = {
 " Goyo settings
 function! s:goyo_enter()
   set linebreak
-  set spell spelllang=en_us
 endfunction
 
 function! s:goyo_leave()
