@@ -60,6 +60,7 @@ let g:which_key_map.f = {
     \ 'name' : '+FZF',
     \ 'f' : [':Files', 'Find files'],
     \ 'o' : [':History', 'Recently opened files'],
+    \ 'n' : [':Notes', 'Opens notes'],
     \ }
 
 set termguicolors
