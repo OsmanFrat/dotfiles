@@ -34,7 +34,7 @@ nnoremap <leader>w :w<CR>
 nnoremap <leader>q :wq<CR>
 
 " Navigation
-nnoremap <leader>:nextbuffer<CR>
+nnoremap <leader>:bn<CR>
 
 " FZF
 nnoremap <leader>ff :Files<CR>
