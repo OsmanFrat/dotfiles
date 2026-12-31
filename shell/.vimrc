@@ -52,19 +52,6 @@ let g:which_key_map.f = {
     \ 'o' : [':History', 'Recently opened files'],
     \ }
 
-" Goyo settings
-function! s:goyo_enter()
-  set linebreak
-endfunction
-
-function! s:goyo_leave()
-  set nolinebreak
-  set nospell
-endfunction
-
-autocmd! User GoyoEnter nested call <SID>goyo_enter()
-autocmd! User GoyoLeave nested call <SID>goyo_leave()
-
 set termguicolors
 
 " Tokyonight theme settings
