@@ -34,7 +34,7 @@ nnoremap <leader>w :w<CR>
 nnoremap <leader>q :wq<CR>
 
 " Navigation
-nnoremap <leader>:bn<CR>
+nnoremap <leader>n :bn<CR>
 
 " FZF
 nnoremap <leader>ff :Files<CR>
@@ -45,9 +45,7 @@ nnoremap <silent> <leader> :WhichKey '<Space>'<CR>
 
 let g:which_key_map = {}
 
-let g:which_key_map.n = {
-    \ 'n' : 'Next buffer',
-    \ }
+let g:which_key_map.n = ['n' , 'Next buffer']
 let g:which_key_map.w = {
     \ 'w' : 'Save file',
     \ 'q' : 'Save and quit',
