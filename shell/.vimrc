@@ -14,7 +14,12 @@ set showmatch
 set autowrite
 set mouse=a
 set clipboard=unnamed,unnamedplus
-
+" For writing
+set nonumber
+set norelativenumber
+set signcolumn=no
+set foldcolumn=0
+set fillchars=eob:\
 
 syntax enable
 
