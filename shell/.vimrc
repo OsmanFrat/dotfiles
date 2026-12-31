@@ -37,7 +37,8 @@ nnoremap <leader>q :wq<CR>
 nnoremap <leader>n :bn<CR>
 nnoremap <leader>b :enew<CR>
 nnoremap <leader>x :bd<CR>
-nnoremap <leader>fn :cd ~/github/notes<Bar>Files --glob '*.org' --glob '*.md' --glob '*.txt'<CR>
+" nnoremap <leader>fn :cd ~/github/notes<Bar>Files<CR>
+nnoremap <leader>fn :call fzf#run({'source': 'find ~/github/notes -type f \( -name "*.org" -o -name "*.md" -o -name "*.txt" \)', 'sink': 'edit'})<CR>
 
 " FZF
 nnoremap <leader>ff :Files<CR>
