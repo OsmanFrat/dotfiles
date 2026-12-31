@@ -3,7 +3,9 @@ set relativenumber
 set tabstop=2
 set shiftwidth=2
 set expandtab
-set nowrap
+" set nowrap
+set linebreak
+set breakindent
 set incsearch
 set hlsearch
 set smartcase
