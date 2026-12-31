@@ -19,7 +19,7 @@ set nonumber
 set norelativenumber
 set signcolumn=no
 set foldcolumn=0
-set fillchars=eob:\
+set fillchars=eob:.
 
 syntax enable
 
