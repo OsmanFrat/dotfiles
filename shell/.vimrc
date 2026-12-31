@@ -37,7 +37,7 @@ nnoremap <leader>q :wq<CR>
 nnoremap <leader>n :bn<CR>
 nnoremap <leader>b :enew<CR>
 nnoremap <leader>x :bd<CR>
-nnoremap <leader>fn :cd github/notes<CR>
+nnoremap <leader>fn :cd ~/github/notes | Files<CR>
 
 
 " FZF
