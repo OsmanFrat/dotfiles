@@ -47,7 +47,7 @@ let g:which_key_map.f = {
 " Goyo settings
 function! s:goyo_enter()
   set linebreak
-  set spell spelllang=en_us,tr
+  set spell spelllang=en_us
 endfunction
 
 function! s:goyo_leave()
