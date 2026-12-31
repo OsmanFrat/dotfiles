@@ -37,7 +37,7 @@ nnoremap <leader>q :wq<CR>
 nnoremap <leader>n :bn<CR>
 nnoremap <leader>b :enew<CR>
 nnoremap <leader>x :bd<CR>
-nnoremap <leader>fn :execute 'cd ~/github' | execute 'Files'<CR>
+nnoremap <leader>fn :cd ~/github<Bar>Files<CR>
 
 
 " FZF
